@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.egg-info/
+applications/
+applications.db
+profile.yaml
+*.html
+.env
+.DS_Store
